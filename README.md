@@ -14,7 +14,7 @@ Fiches pédagogiques sur les vulnérabilités SQL injection et leurs exploitatio
 - **Time Based** : Blind SQLi avec délais
 
 ## 🎯 Concepts clés
-SELECT * FROM users WHERE id=1      OU      SELECT * FROM users WHERE id=1 OR '1'='1' → tous les users
+SELECT * FROM users WHERE id=1      **OU**      SELECT * FROM users WHERE id=1 OR '1'='1' → tous les users
 
 
 ## Cas d'usage
