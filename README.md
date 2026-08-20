@@ -25,7 +25,7 @@ SELECT * FROM users WHERE id=1 OR '1'='1' → tous les users
 - Escalade de privilèges
 
 ## ⚠️ Légal
-Seulement sur environnements de test autorisés (root-me.org, HackTheBox, etc.)
+Seulement sur l'environnement de test autorisés root-me.org
 
 ---
 
