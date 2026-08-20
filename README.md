@@ -13,8 +13,10 @@ Fiches pédagogiques sur les vulnérabilités SQL injection et leurs exploitatio
 - **String** : Injection sur paramètres texte
 - **Time Based** : Blind SQLi avec délais
 
+
 ## 🎯 Concepts clés
 SELECT * FROM users WHERE id=1      **OU**      SELECT * FROM users WHERE id=1 OR '1'='1' → tous les users
+
 
 
 ## Cas d'usage
@@ -22,6 +24,7 @@ SELECT * FROM users WHERE id=1      **OU**      SELECT * FROM users WHERE id=1 O
 - Authentification bypass
 - Modification/suppression données
 - Escalade de privilèges
+
 
 ## ⚠️ Légal
 Seulement sur l'environnement de tests autorisés root-me.org
